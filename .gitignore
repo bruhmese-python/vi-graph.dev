@@ -1,7 +1,6 @@
 *.dev.html
 *.dev.js
 *.dev.css
-landing.html
 landing.css
 minify.py
 .DS_Store
